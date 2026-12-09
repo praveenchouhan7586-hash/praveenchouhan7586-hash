@@ -1,16 +1,14 @@
-## Hi there 👋
+# नमस्ते, मैं प्रवीण चौहान 👋
 
-<!--
-**praveenchouhan7586-hash/praveenchouhan7586-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI और Technology सीखने वाला | Digital Business Explorer | Lifelong Learner 🚀
 
-Here are some ideas to get you started:
+## 🌱 मैं अभी क्या सीख रहा हूँ
+- Git और GitHub
+- AI Tools और Automation
+- Digital Business
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 मेरा लक्ष्य
+तकनीक सीखकर अपना डिजिटल बिज़नेस खड़ा करना और दूसरों की मदद करना।
+
+## 📫 संपर्क
+- GitHub: praveenchouhan7586-hash
